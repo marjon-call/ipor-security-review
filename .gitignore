@@ -1,0 +1,15 @@
+# Build
+out/
+cache/
+
+# Dependencies
+node_modules/
+
+# Tools
+docsGetter.py
+
+# Build artifacts
+nexus_build_result.yaml
+
+# Env
+.env
