@@ -1,0 +1,15 @@
+# IPOR Protocol — Deduplicated Security Review
+# Refactored from Immunefi Instascope output
+# Original: 29 contract dirs (350 files) → Deduplicated: 65 unique files
+
+[profile.default]
+src = "src/contracts"
+out = "out"
+libs = ["lib"]
+test = "test"
+script = "script"
+cache_path = "cache"
+solc = "0.8.26"
+optimizer = true
+optimizer_runs = 1000000
+extra_output = ["abi", "storageLayout"]
